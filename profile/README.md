@@ -4,8 +4,8 @@
 
 **Deterministic, verify-first developer infrastructure for autonomous AI software engineering.**
 
-[![Total Downloads](https://img.shields.io/badge/downloads-5.8k%2B-10b981?style=flat&logo=npm&logoColor=white)](https://picadolabs.me)
-[![Contributors](https://img.shields.io/badge/contributors-41%2B-2563eb?style=flat&logo=github&logoColor=white)](https://github.com/PicadoLabs)
+[![Total Downloads](https://img.shields.io/badge/downloads-7.2k%2B-10b981?style=flat&logo=npm&logoColor=white)](https://picadolabs.me)
+[![Contributors](https://img.shields.io/badge/contributors-42+%2B-2563eb?style=flat&logo=github&logoColor=white)](https://github.com/PicadoLabs)
 [![License](https://img.shields.io/badge/license-Apache--2.0-64748b?style=flat&logo=apache&logoColor=white)](LICENSE)
 [![Website](https://img.shields.io/badge/website-picadolabs.me-09090b?style=flat&logo=googlechrome&logoColor=white)](https://picadolabs.me)
 
